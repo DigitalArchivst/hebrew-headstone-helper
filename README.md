@@ -6,16 +6,16 @@ Use a photograph of a Hebrew inscription to make a first transcription and trans
 
 [Version 9.0 in Open-Genealogy](https://github.com/DigitalArchivst/Open-Genealogy/blob/main/hebrew-headstones/hebrew-headstone-helper-v9.md) draws on versions 6, 7 and 8.1. Start there for the latest combined instructions. This collection preserves versions 8.1 and 7 for comparison. Check the [Open-Genealogy license](https://github.com/DigitalArchivst/Open-Genealogy/blob/main/LICENSE) for material from that project.
 
-## Try one inscription with version 8.1
+## Try one inscription with version 9.0
 
 Use a photo you are entitled to share with a hosted AI service. Leave out private inscriptions and details about living people.
 
-1. [Open the v8.1 instructions](prompts/H3_v8_1_prompt.txt) and copy the text into a new chat that accepts photographs.
+1. [Open the v9.0 instructions](https://github.com/DigitalArchivst/Open-Genealogy/blob/main/hebrew-headstones/hebrew-headstone-helper-v9.md) and copy the text into a new chat that accepts photographs.
 2. Crop out nearby stones and identifying details about living people before uploading it.
 3. Ask for the Hebrew line by line, an English translation and a list of uncertain letters. Ask which visible words support any suggested relationship.
 4. Compare each line with the stone. Check names, dates and family relationships with a knowledgeable reader and other records before adding them to your tree.
 
-For comparison, the [earlier v7 instructions](prompts/H3_v7_prompt.txt) remain available.
+For comparison, try the same photograph with [version 8.1](prompts/H3_v8_1_prompt.txt) or [version 7](prompts/H3_v7_prompt.txt). If the readings differ, mark the disputed letters and check the photograph again.
 
 The prompt text is available under [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE). Check the rights for any photograph separately.
 
