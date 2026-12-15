@@ -1,42 +1,28 @@
-# Hebrew Headstone Helper (H3) Prompts
+# Hebrew Headstone Helper
 
-A collection of carefully‑crafted **AI prompts** for analysing Hebrew and Jewish headstones.
+Use a photograph of a Hebrew inscription to make a first transcription and translation. A transcription records the letters you can see. A translation gives their meaning in another language.
 
-The prompts guide large‑language‑model assistants to deliver accurate transcriptions, translations, date conversions, symbol interpretations, and cultural context—helping genealogists and family historians unlock the information carved in stone.
+## Choose a version
 
-| Prompt file | Version | Release date | Highlights |
-|-------------|---------|--------------|------------|
-| `H3_v7_prompt.md` | v7 | 2025‑01‑?? | Original “Hebrew Headstone Helper” prompt. |
-| `H3_v8_1_prompt.md` | v8.1 | 2025‑04‑22 | Better date logic, confidence scores, multi‑image handling, formatting fixes. |
+[Version 9.0 in Open-Genealogy](https://github.com/DigitalArchivst/Open-Genealogy/blob/main/hebrew-headstones/hebrew-headstone-helper-v9.md) draws on versions 6, 7 and 8.1. Start there for the latest combined instructions. This collection preserves versions 8.1 and 7 for comparison. Check the [Open-Genealogy license](https://github.com/DigitalArchivst/Open-Genealogy/blob/main/LICENSE) for material from that project.
 
-## Repository structure
+## Try one inscription with version 8.1
 
-```
-prompts/               → all released prompt files  
-README.md              → overview & usage  
-CHANGELOG.md           → version‑by‑version notes  
-CONTRIBUTING.md        → how to propose improvements  
-LICENSE                → MIT License (for prompt text)  
-examples/              → sample inputs & outputs (optional)  
-```
+Use a photo you are entitled to share with a hosted AI service. Leave out private inscriptions and details about living people.
 
-## Quick start
+1. [Open the v8.1 instructions](prompts/H3_v8_1_prompt.txt) and copy the text into a new chat that accepts photographs.
+2. Crop out nearby stones and identifying details about living people before uploading it.
+3. Ask for the Hebrew line by line, an English translation and a list of uncertain letters. Ask which visible words support any suggested relationship.
+4. Compare each line with the stone. Check names, dates and family relationships with a knowledgeable reader and other records before adding them to your tree.
 
-1. Pick the prompt version you need (newest recommended).  
-2. Copy the Markdown text **as‑is** into your LLM chat.  
-3. Provide a headstone image or details.  
-4. Receive a structured, culturally sensitive report.
+For comparison, the [earlier v7 instructions](prompts/H3_v7_prompt.txt) remain available.
 
-## Why multiple versions?
+The prompt text is available under [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE). Check the rights for any photograph separately.
 
-Prompts evolve. Older versions remain for replication or comparison.  
-Use **v8.1** for the most accurate date conversion and clearer uncertainty reporting.
+## Privacy and help
 
-## Contributing
+For a privacy concern, correction involving a person or request to remove material, [contact Steve privately](https://aigenealogyinsights.com/contact/). You can use email without a GitHub account. Send the project name and page link first. Leave out personal details, images and records.
 
-Feedback is welcome—see `CONTRIBUTING.md`.
+For a software vulnerability, [report it privately on GitHub](https://github.com/DigitalArchivst/hebrew-headstone-helper/security/advisories/new). Please keep sensitive information out of public issues.
 
-## License
-
-Prompt text is released under a Creative Commons Attribution-NonCommercial 4.0 International CC BY-NC 4.0 Public License (see `LICENSE`).  
-Images in `examples/` may have separate credits.
+[Explore more family history tools](https://github.com/DigitalArchivst/Open-Genealogy)
